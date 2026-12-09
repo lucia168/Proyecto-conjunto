@@ -1,1 +1,79 @@
+body {
+
+    background-color: #eee;
+}
+
+header {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 15px 20px;
+}
+
+#menuPrincipal {
+    background-color: #444;
+}
+
+#menuPrincipal ul {
+    list-style: none;
+    padding: 0px;
+}
+
+#menuPrincipal ul li {
+    list-style: none;
+    padding: 0px;
+    border: solid;
+    border-width: 1em;
+    display: inline;
+    border-radius:30px;
+    border-style: inset;
+}
+
+.enlaceMenuPrincipal {
+    color: #fff;
+}
+
+a {
+    text-decoration: none;
+    display: inline;
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    font-family: "Georgia";
+    text-shadow: red 0 -2px;
+    font-weight:bold;
+}
+a:hover {
+    background-color: #fff;
+    color: 
+}
+
+#titulo {
+    background-color: #333;
+    color: #fff;
+    margin-bottom:0px 0px 15px 0px;
+}
+
+h2 {
+    background-color: #333;
+    color: #fff;
+    padding: 10px;
+    font-size: 1.2rem;
+}
+
+article {
+    border: 1px solid #ccc;
+    background-color: #fff;
+    margin-bottom: 10px;
+    padding: 10px;
+}
+
+footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+.textoRojo {
 
