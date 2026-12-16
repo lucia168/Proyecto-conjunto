@@ -46,6 +46,9 @@ a {
 a:hover {
     background-color: #FFB5C0;
     color: #654321;
+    border: 2px solid #EED9C4;
+    border-radius: 12px;
+    padding: 16px;
 }
 
 #titulo {
