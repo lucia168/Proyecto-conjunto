@@ -41,6 +41,7 @@ a {
     font-family: "Georgia";
     text-shadow: pink 0 -2px;
     font-weight:bold;
+    color: #654321;
 }
 a:hover {
     background-color: #FFB5C0;
