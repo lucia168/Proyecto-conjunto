@@ -43,8 +43,8 @@ a {
     font-weight:bold;
 }
 a:hover {
-    background-color: #fff;
-    color: 
+    background-color: #FFB5C0;
+    color: #654321;
 }
 
 #titulo {
@@ -54,8 +54,8 @@ a:hover {
 }
 
 h2 {
-    background-color: #333;
-    color: #fff;
+    background-color: #FFF;
+    color: #654321;
     padding: 10px;
     font-size: 1.2rem;
 }
