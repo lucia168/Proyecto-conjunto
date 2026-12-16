@@ -1,17 +1,17 @@
 body {
 
-    background-color: #eee;
+    background-color: #EED9C4;
 }
 
 header {
-    background-color: #333;
-    color: #fff;
+    background-color: #EED9C4;
+    color: #654321;
     text-align: center;
     padding: 15px 20px;
 }
 
 #menuPrincipal {
-    background-color: #444;
+    background-color: #EED9C4;
 }
 
 #menuPrincipal ul {
@@ -30,7 +30,7 @@ header {
 }
 
 .enlaceMenuPrincipal {
-    color: #fff;
+    color: ##654321;
 }
 
 a {
@@ -48,28 +48,28 @@ a:hover {
 }
 
 #titulo {
-    background-color: #333;
-    color: #fff;
+    background-color: #FFB5C0;
+    color: #654321;
     margin-bottom:0px 0px 15px 0px;
 }
 
 h2 {
-    background-color: #FFF;
+    background-color: #654321;
     color: #654321;
     padding: 10px;
     font-size: 1.2rem;
 }
 
 article {
-    border: 1px solid #ccc;
-    background-color: #fff;
+    border: 1px solid #654321;
+    background-color: #FFB5C0;
     margin-bottom: 10px;
     padding: 10px;
 }
 
 footer {
-    background-color: #333;
-    color: #fff;
+    background-color: #EED9C4;
+    color: #654321;
     text-align: center;
     padding: 10px;
     margin-bottom: 20px;
@@ -80,4 +80,4 @@ footer {
   margin: 0 16px 12px 0
 }
 
-.textoRojo {
+
