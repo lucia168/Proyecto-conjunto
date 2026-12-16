@@ -34,13 +34,10 @@ header {
 }
 
 a {
-    text-decoration: none;
-    display: inline;
     padding: 10px 20px;
     font-size: 1.2rem;
     font-family: "Georgia";
     text-shadow: pink 0 -2px;
-    font-weight:bold;
     color: #654321;
 }
 a:hover {
