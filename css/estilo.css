@@ -39,7 +39,7 @@ a {
     padding: 10px 20px;
     font-size: 1.2rem;
     font-family: "Georgia";
-    text-shadow: red 0 -2px;
+    text-shadow: pink 0 -2px;
     font-weight:bold;
 }
 a:hover {
