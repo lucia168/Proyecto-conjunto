@@ -75,8 +75,8 @@ footer {
     margin-bottom: 20px;
 }
 .floatR {
-    float: left;
-  width: 220px;
+    float: right;
+  width: 300px;
   margin: 0 16px 12px 0
 }
 
